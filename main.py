@@ -1,4 +1,4 @@
-import re,glob
+import glob,re
 f,=glob.glob('/input/*');w=open('/output'+f[6:-3]+'.out','w').write
 for b in re.split('\\d.*',open(f).read())[2:]:
  c=b.find('\n',1);g=b+'#'*c;d={g.find('S'):0};q=[*d]
